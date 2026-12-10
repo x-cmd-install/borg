@@ -24,6 +24,16 @@ Total: **100,440** lines of code across **404** files in the top 5 languages.
 | Cython | 5,551 | 667 | 1,040 | 23 |
 | C | 957 | 368 | 124 | 6 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.5 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 3/8 approved changesets -- score normalized to 3
+- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/borgbackup/borg>
@@ -38,7 +48,7 @@ Total: **100,440** lines of code across **404** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,998 · **Forks**: 895 · **Open issues**: 4,718 · **Contributors**: 337
+- **Stars**: 14,001 · **Forks**: 895 · **Open issues**: 4,718 · **Contributors**: 337
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **100,440** lines of code across **404** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 42 | 11 | 4 | 7 | 52 |
-| last60d | 2026-10-10 | 1 | 104 | 20 | 10 | 12 | 111 |
-| 90d | 2026-09-10 | 2 | 225 | 25 | 30 | 24 | 554 |
-| last180d | 2026-06-12 | 6 | 640 | 33 | 140 | 46 | 1931 |
-| 360d | 2025-12-14 | 9 | 968 | 38 | 276 | 58 | 2653 |
-| last720d | 2024-12-19 | 18 | 1304 | 41 | 462 | 68 | 2791 |
+| 30d | 2026-11-10 | 1 | 39 | 11 | 3 | 7 | 52 |
+| last60d | 2026-10-11 | 1 | 102 | 20 | 10 | 12 | 111 |
+| 90d | 2026-09-11 | 2 | 222 | 25 | 30 | 23 | 554 |
+| last180d | 2026-06-13 | 6 | 637 | 33 | 140 | 46 | 1931 |
+| 360d | 2025-12-15 | 9 | 965 | 38 | 276 | 58 | 2653 |
+| last720d | 2024-12-20 | 18 | 1303 | 41 | 461 | 68 | 2791 |
 
 ## Release assets
 
@@ -86,4 +96,4 @@ Install metadata for borg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T10:50:11Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:01:46Z._
