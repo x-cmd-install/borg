@@ -24,16 +24,6 @@ x install borg
 | Cython | 5,551 | 667 | 1,040 | 23 |
 | C | 957 | 368 | 124 | 6 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **6.5 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (3/10) — Found 3/8 approved changesets -- score normalized to 3
-- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/borgbackup/borg>
@@ -48,7 +38,7 @@ x install borg
 
 ## 流行度
 
-- **Star**: 14,001 · **Fork**: 895 · **开放 issue**: 4,718 · **贡献者**: 337
+- **Star**: 14,000 · **Fork**: 895 · **开放 issue**: 4,718 · **贡献者**: 337
 
 ## 累计统计
 
@@ -58,12 +48,12 @@ x install borg
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 39 | 11 | 3 | 7 | 52 |
-| last60d | 2026-10-11 | 1 | 102 | 20 | 10 | 12 | 111 |
-| 90d | 2026-09-11 | 2 | 222 | 25 | 30 | 23 | 554 |
-| last180d | 2026-06-13 | 6 | 637 | 33 | 140 | 46 | 1931 |
-| 360d | 2025-12-15 | 9 | 965 | 38 | 276 | 58 | 2653 |
-| last720d | 2024-12-20 | 18 | 1303 | 41 | 461 | 68 | 2791 |
+| 30d | 2026-11-11 | 1 | 39 | 11 | 3 | 7 | 52 |
+| last60d | 2026-10-12 | 1 | 99 | 19 | 9 | 12 | 111 |
+| 90d | 2026-09-12 | 2 | 218 | 25 | 28 | 23 | 554 |
+| last180d | 2026-06-14 | 6 | 632 | 33 | 140 | 46 | 1931 |
+| 360d | 2025-12-16 | 9 | 962 | 38 | 276 | 58 | 2653 |
+| last720d | 2024-12-21 | 18 | 1303 | 41 | 461 | 68 | 2791 |
 
 ## Release 资产
 
@@ -96,4 +86,4 @@ borg 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:01:47Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T14:37:43Z._
