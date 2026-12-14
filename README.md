@@ -14,12 +14,12 @@ x install borg
 
 ## Code insight
 
-Total: **100,440** lines of code across **404** files in the top 5 languages.
+Total: **100,694** lines of code across **404** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 70,244 | 7,270 | 12,043 | 245 |
-| ReStructuredText | 14,524 | 0 | 4,164 | 67 |
+| Python | 70,497 | 7,298 | 12,083 | 245 |
+| ReStructuredText | 14,525 | 0 | 4,164 | 67 |
 | Bitbake | 6,879 | 44 | 370 | 63 |
 | Cython | 5,551 | 667 | 1,040 | 23 |
 | C | 957 | 368 | 124 | 6 |
@@ -33,27 +33,27 @@ Total: **100,440** lines of code across **404** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.4.6rc1` (2026-07-18)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 14,003 · **Forks**: 896 · **Open issues**: 4,718 · **Contributors**: 337
+- **Stars**: 14,007 · **Forks**: 896 · **Open issues**: 4,719 · **Contributors**: 337
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 5105 · **Open PRs**: 45 · **Closed issues**: 4564 · **Open issues**: 154 · **Commits**: 11698
+- **Releases**: 129 · **Merged PRs**: 5108 · **Open PRs**: 43 · **Closed issues**: 4565 · **Open issues**: 154 · **Commits**: 11707
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 27 | 13 | 0 | 3 | 35 |
-| last60d | 2026-10-14 | 1 | 93 | 22 | 8 | 11 | 99 |
-| 90d | 2026-09-14 | 2 | 209 | 28 | 27 | 23 | 444 |
-| last180d | 2026-06-16 | 6 | 625 | 36 | 140 | 45 | 1882 |
-| 360d | 2025-12-18 | 9 | 961 | 41 | 275 | 58 | 2633 |
-| last720d | 2024-12-23 | 18 | 1302 | 44 | 460 | 68 | 2791 |
+| 30d | 2026-11-14 | 1 | 27 | 10 | 0 | 2 | 48 |
+| last60d | 2026-10-15 | 1 | 96 | 19 | 9 | 9 | 112 |
+| 90d | 2026-09-15 | 2 | 210 | 26 | 28 | 23 | 457 |
+| last180d | 2026-06-17 | 6 | 627 | 33 | 141 | 45 | 1895 |
+| 360d | 2025-12-19 | 9 | 964 | 39 | 276 | 58 | 2646 |
+| last720d | 2024-12-24 | 18 | 1300 | 42 | 460 | 67 | 2798 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for borg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T12:55:17Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:34:21Z._
