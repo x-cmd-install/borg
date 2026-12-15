@@ -33,27 +33,27 @@ Total: **100,694** lines of code across **404** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.4.6rc1` (2026-07-18)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 14,007 · **Forks**: 896 · **Open issues**: 4,719 · **Contributors**: 337
+- **Stars**: 14,011 · **Forks**: 896 · **Open issues**: 4,719 · **Contributors**: 337
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 5108 · **Open PRs**: 43 · **Closed issues**: 4565 · **Open issues**: 154 · **Commits**: 11707
+- **Releases**: 129 · **Merged PRs**: 5110 · **Open PRs**: 45 · **Closed issues**: 4565 · **Open issues**: 154 · **Commits**: 11711
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 27 | 10 | 0 | 2 | 48 |
-| last60d | 2026-10-15 | 1 | 96 | 19 | 9 | 9 | 112 |
-| 90d | 2026-09-15 | 2 | 210 | 26 | 28 | 23 | 457 |
-| last180d | 2026-06-17 | 6 | 627 | 33 | 141 | 45 | 1895 |
-| 360d | 2025-12-19 | 9 | 964 | 39 | 276 | 58 | 2646 |
-| last720d | 2024-12-24 | 18 | 1300 | 42 | 460 | 67 | 2798 |
+| 30d | 2026-11-15 | 1 | 29 | 12 | 0 | 2 | 54 |
+| last60d | 2026-10-16 | 1 | 98 | 21 | 9 | 9 | 118 |
+| 90d | 2026-09-16 | 2 | 209 | 28 | 28 | 23 | 463 |
+| last180d | 2026-06-18 | 6 | 624 | 35 | 140 | 45 | 1901 |
+| 360d | 2025-12-20 | 9 | 965 | 41 | 274 | 58 | 2652 |
+| last720d | 2024-12-25 | 18 | 1300 | 44 | 460 | 67 | 2801 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for borg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:34:21Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:13:46Z._
