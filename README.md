@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,027 · **Forks**: 900 · **Open issues**: 4,719 · **Contributors**: 338
+- **Stars**: 14,040 · **Forks**: 900 · **Open issues**: 4,719 · **Contributors**: 338
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 5113 · **Open PRs**: 46 · **Closed issues**: 4565 · **Open issues**: 154 · **Commits**: 11717
+- **Releases**: 129 · **Merged PRs**: 5113 · **Open PRs**: 47 · **Closed issues**: 4565 · **Open issues**: 154 · **Commits**: 11717
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 26 | 13 | 0 | 2 | 60 |
-| last60d | 2026-10-20 | 1 | 97 | 21 | 9 | 9 | 124 |
-| 90d | 2026-09-20 | 2 | 200 | 27 | 28 | 19 | 469 |
-| last180d | 2026-06-22 | 6 | 623 | 36 | 138 | 45 | 1907 |
-| 360d | 2025-12-24 | 9 | 964 | 42 | 269 | 58 | 2658 |
-| last720d | 2024-12-29 | 18 | 1293 | 45 | 458 | 67 | 2806 |
+| 30d | 2026-11-20 | 0 | 26 | 14 | 0 | 2 | 47 |
+| last60d | 2026-10-21 | 1 | 97 | 22 | 9 | 9 | 110 |
+| 90d | 2026-09-21 | 2 | 199 | 28 | 27 | 19 | 318 |
+| last180d | 2026-06-23 | 6 | 619 | 37 | 138 | 45 | 1863 |
+| 360d | 2025-12-25 | 8 | 964 | 43 | 269 | 58 | 2657 |
+| last720d | 2024-12-30 | 18 | 1292 | 46 | 458 | 67 | 2800 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for borg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:44:08Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:33:04Z._
