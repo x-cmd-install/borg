@@ -24,6 +24,16 @@ Total: **100,708** lines of code across **404** files in the top 5 languages.
 | Cython | 5,551 | 667 | 1,040 | 23 |
 | C | 957 | 368 | 124 | 6 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.5 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 3/8 approved changesets -- score normalized to 3
+- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/borgbackup/borg>
@@ -38,22 +48,22 @@ Total: **100,708** lines of code across **404** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 14,104 · **Forks**: 904 · **Open issues**: 4,719 · **Contributors**: 338
+- **Stars**: 14,155 · **Forks**: 904 · **Open issues**: 4,719 · **Contributors**: 338
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 5116 · **Open PRs**: 50 · **Closed issues**: 4565 · **Open issues**: 154 · **Commits**: 11723
+- **Releases**: 129 · **Merged PRs**: 5116 · **Open PRs**: 51 · **Closed issues**: 4565 · **Open issues**: 154 · **Commits**: 11723
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 24 | 16 | 0 | 2 | 53 |
-| last60d | 2026-10-25 | 1 | 95 | 23 | 7 | 9 | 116 |
-| 90d | 2026-09-25 | 2 | 175 | 31 | 23 | 18 | 324 |
-| last180d | 2026-06-27 | 6 | 612 | 40 | 132 | 43 | 1869 |
-| 360d | 2025-12-29 | 8 | 967 | 46 | 267 | 58 | 2663 |
-| last720d | 2025-01-03 | 18 | 1295 | 49 | 454 | 67 | 2806 |
+| 30d | 2026-11-27 | 0 | 23 | 17 | 0 | 2 | 33 |
+| last60d | 2026-10-28 | 1 | 90 | 24 | 7 | 9 | 106 |
+| 90d | 2026-09-28 | 1 | 156 | 32 | 17 | 16 | 255 |
+| last180d | 2026-06-30 | 6 | 603 | 41 | 130 | 42 | 1763 |
+| 360d | 2026-01-01 | 8 | 966 | 47 | 264 | 57 | 2661 |
+| last720d | 2025-01-06 | 18 | 1291 | 50 | 451 | 67 | 2801 |
 
 ## Release assets
 
@@ -86,4 +96,4 @@ Install metadata for borg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:41:44Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:15:33Z._
