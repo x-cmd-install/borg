@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.4.6rc1` (2026-07-18)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-28
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 14,164 · **Forks**: 905 · **Open issues**: 4,721 · **Contributors**: 338
+- **Stars**: 14,178 · **Forks**: 906 · **Open issues**: 4,722 · **Contributors**: 338
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 5116 · **Open PRs**: 53 · **Closed issues**: 4566 · **Open issues**: 155 · **Commits**: 11723
+- **Releases**: 129 · **Merged PRs**: 5117 · **Open PRs**: 55 · **Closed issues**: 4566 · **Open issues**: 156 · **Commits**: 11725
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 22 | 19 | 1 | 3 | 33 |
-| last60d | 2026-10-29 | 1 | 79 | 25 | 7 | 9 | 106 |
-| 90d | 2026-09-29 | 1 | 148 | 33 | 15 | 17 | 255 |
-| last180d | 2026-07-01 | 6 | 602 | 43 | 131 | 43 | 1763 |
-| 360d | 2026-01-02 | 8 | 966 | 49 | 265 | 58 | 2661 |
-| last720d | 2025-01-07 | 18 | 1291 | 52 | 452 | 68 | 2801 |
+| 30d | 2026-11-29 | 0 | 21 | 21 | 1 | 4 | 35 |
+| last60d | 2026-10-30 | 1 | 70 | 27 | 7 | 10 | 108 |
+| 90d | 2026-09-30 | 1 | 148 | 35 | 15 | 18 | 257 |
+| last180d | 2026-07-02 | 6 | 598 | 45 | 129 | 44 | 1765 |
+| 360d | 2026-01-03 | 8 | 967 | 51 | 265 | 59 | 2663 |
+| last720d | 2025-01-08 | 18 | 1292 | 54 | 452 | 69 | 2803 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for borg lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:45:24Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:45:01Z._
